@@ -49,4 +49,4 @@ relatórios, automação).
 
 ## Licença
 
-A definir.
+[MIT](LICENSE) — © 2026 Sérgio Azevedo / Argonautas.
